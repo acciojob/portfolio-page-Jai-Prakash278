@@ -1,2 +1,29 @@
 
-/* Your CSS Code here. */
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+img {
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+h1 {
+    color: #2563eb;
+}
+
+section {
+    margin-top: 25px;
+}
+
+a {
+    color: #0077b5;
+    text-decoration: none;
+}
+
+li {
+    margin-bottom: 10px;
+}
